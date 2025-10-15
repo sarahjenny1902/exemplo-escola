@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="assets/css/style.css"> 
+</head>
+<body>
+    <header>
+        <h1>Yandere Simulator</h1>
+        <button id="mudar-tema">Mudar Tema</button>
+    </header>
+
+    <main>
+        <section class="personagem-container">
+            <h2 id="nome-personagem"></h2>
+            <img id="imagem-personagem" src="assets/img/Yandere_dere_chan.png" alt="Personagem">
+        </section>
+
+        <section class="status-barras">
+            <h3>Status</h3>
+            <p>Energia: <span id="barra-energia"></span></p>
+            <p>Nível: <span id="barra-nivel"></span></p>
+        </section>
+
+        <section class="acoes">
+            <button id="mudar-personagem">Mudar Personagem</button>
+
+            <button class="acao" data-tipo="treinar">Treinar</button>
+            <button class="acao" data-tipo="descansar">Descansar</button>
+
+            <p id="feedback-acao"></p>
+        </section>
+    </main>
+
+    <script src="app.js"></script> 
+</body>
+</html>
